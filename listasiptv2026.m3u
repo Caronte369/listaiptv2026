@@ -11,16 +11,18 @@ http://179.1.146.22:8000/play/a0bx/index.m3u8
 http://190.60.39.220:8000/play/a08o/index.m3u8
 #EXTINF: -1,PANAMERICANA
 http://179.1.146.22:8000/play/a0na/index.m3u8
-#EXTINF: -1,NickJr
-http://45.70.168.162:12339/play/a015/index.m3u8
-#EXTINF: -1,ATV Mas
-http://200.48.65.77:8000/play/a01b/index.m3u8
+#EXTINF: -1,Disney JR
+http://179.1.146.22:8000/play/a0hz/index.m3u8
+#EXTINF: -1,DisneyChannel
+http://179.1.146.22:8000/play/a0ga/index.m3u8
+#EXTINF: -1,FHfamily
+http://179.1.146.22:8000/play/a09t/index.m3u8
 #EXTINF: -1,ATV
-http://200.48.65.77:8000/play/a01d
+http://179.1.146.22:8000/play/a0io/index.m3u8
 #EXTINF: -1,AXN
 http://45.70.168.162:12339/play/a00z/index.m3u8
 #EXTINF: -1,AandE
-http://200.48.65.77:8000/play/a01s
+http://179.1.146.22:8000/play/a0bb/index.m3u8
 #EXTINF: -1,LAS ESTRELLAS
 http://45.70.168.162:12339/play/a01j/index.m3u8
 #EXTINF: -1,Red Global
@@ -46,9 +48,7 @@ http://179.1.146.22:8000/play/a0rc/index.m3u8
 #EXTINF: -1,AnimalPlanet
 http://45.70.168.162:12339/play/a00b/index.m3u8
 #EXTINF: -1,AMC
-http://200.48.65.77:8000/play/a01u
-#EXTINF: -1,Disney JR
-http://200.48.65.77:8000/play/a00c
+http://179.1.146.22:8000/play/a0bn/index.m3u8
 #EXTINF: -1, A3S
 http://179.1.146.22:8000/play/a0iz/index.m3u8
 #EXTINF: -1, CARTOON NETWORK
@@ -90,19 +90,19 @@ http://45.70.168.162:12339/play/a00k/index.m3u8
 #EXTINF: -1,CINECANAL
 http://45.70.168.162:12339/play/a004/index.m3u8
 #EXTINF: -1,ComedyCentral1
-http://200.48.65.77:8000/play/a01f
+http://179.1.146.22:8000/play/a0bc/index.m3u8
 #EXTINF: -1,DHE
-http://200.48.65.77:8000/play/a00z
+http://179.1.146.22:8000/play/a0hn/index.m3u8
 #EXTINF: -1,DePelicula
 http://190.60.39.220:8000/play/a04v/index.m3u8
 #EXTINF: -1,DiscoveryScience
-http://200.110.169.127:8000/play/a09j
+http://179.1.146.22:8000/play/a0i3/index.m3u8
 #EXTINF: -1,DiscoveryTurbo
 http://45.70.168.162:12339/play/a016/index.m3u8
 #EXTINF: -1,DiscoveryChannel
 http://45.70.168.162:12339/play/a00a/index.m3u8
 #EXTINF: -1,DiscoveryKids
-http://200.48.65.77:8000/play/a00o
+http://179.1.146.22:8000/play/a0hu/index.m3u8
 #EXTINF: -1,USA
 http://170.244.209.30:8000/play/a15y/index.m3u8
 #EXTINF: -1,MEMORIAS FILM
@@ -118,17 +118,17 @@ http://45.70.168.162:12339/play/a002/index.m3u8
 #EXTINF: -1,PASIONES
 http://179.1.146.22:8000/play/a0hd/index.m3u8
 #EXTINF: -1,TLC
-http://200.48.65.77:8000/play/a00k
+http://179.1.146.22:8000/play/a0r4/index.m3u8
 #EXTINF: -1,xtreme Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 #EXTINF: -1,BBC NEWS
 http://179.1.146.22:8000/play/a0ry/index.m3u8
 #EXTINF: -1,UNIVERSAL TV
-http://181.78.79.131:8000/play/a0mw
+http://179.1.146.22:8000/play/a0ku/index.m3u8
 #EXTINF: -1,TNT SERIES
-http://200.110.169.127:8000/play/a073
+http://179.1.146.22:8000/play/a0kx/index.m3u8
 #EXTINF: -1,WARNER HD 
-http://181.78.79.131:8000/play/a0pz
+http://179.1.146.22:8000/play/a0bi/index.m3u8
 #EXTINF: -1,BITME
 http://181.78.8.199:8000/play/a0ga/index.m3u8
 #EXTINF: -1,STAR CHANNEL2
@@ -143,14 +143,18 @@ http://170.244.209.30:8000/play/a12y/index.m3u8
 http://170.244.209.30:8000/play/a0h6/index.m3u8
 #EXTINF: -1,HISTORY 2
 http://170.244.209.30:8000/play/a15n/index.m3u8
-#EXTINF: -1,NICK 2
+#EXTINF: -1,NICKELODEON
 http://170.244.209.30:8000/play/a167/index.m3u8
+#EXTINF: -1,NickJr
+http://179.1.146.22:8000/play/a0ct/index.m3u8
 #EXTINF: -1,SPACE HD
 http://170.244.209.30:8000/play/a1c8/index.m3u8
 #EXTINF: -1,SUN
 http://170.244.209.30:8000/play/a0hr/index.m3u8
 #EXTINF: -1,SONY 
 http://170.244.209.30:8000/play/a12j/index.m3u8
+#EXTINF: -1, SonyMovies
+http://179.1.146.22:8000/play/a0hy/index.m3u8
 #EXTINF: -1,STAR CHANNEL
 http://170.244.209.30:8000/play/a12l/index.m3u8
 #EXTINF: -1,COMEDY CENTRAL 
@@ -202,4 +206,7 @@ http://45.70.168.162:12339/play/a00j/index.m3u8
 #EXTINF: -1,ESPN7
 http://45.70.168.162:12339/play/a00i/index.m3u8
 #EXTINF: -1,ESPN PREMIUM
+http://179.1.146.22:8000/play/a0ho/index.m3u8
+#EXTINF: -1, LoveNature
+http://179.1.146.22:8000/play/a0rp/index.m3u8
 
